@@ -1,3 +1,9 @@
+## v0.10.0 (2026-12-05)
+
+### Feat
+
+- **seasonal**: aplica o acento das datas na primeira pintura
+
 ## v0.9.0 (2026-11-27)
 
 ### Feat
