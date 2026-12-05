@@ -21,10 +21,8 @@ import { SiteSidebar } from '../site-sidebar/site-sidebar';
       </main>
       <app-site-footer />
     </div>
-    <!-- Carregadas à parte quando o navegador fica ocioso: só aparecem nas datas. -->
-    @defer (on idle) {
-      <vg-seasonal greeting="none" />
-    }
+    <!-- Só aparecem nas datas; a decoração do dia é baixada à parte. -->
+    <vg-seasonal greeting="none" />
   `,
   host: { class: 'layout layout--sidebar' },
 })
