@@ -28,6 +28,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "*",
+                "input": "node_modules/@vinicgobbi/ui/assets/brand",
+                "output": "."
               }
             ],
             "styles": ["src/styles.scss"],
