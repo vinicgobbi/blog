@@ -1,3 +1,9 @@
+## v0.11.0 (2026-12-07)
+
+### Feat
+
+- **brand**: usa a foto na marca e o favicon VG da lib
+
 ## v0.10.0 (2026-12-05)
 
 ### Feat
